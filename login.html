@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Food Ordering Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-card">
+      <a href="index.html" class="back-link">Back to website</a>
+      <p class="eyebrow">Secure Access</p>
+      <h1>Login to continue</h1>
+      <p class="login-copy">Use the demo credentials below for testing.</p>
+      <div class="demo-box">
+        <span>Email: <strong>user@gmail.com</strong></span>
+        <span>Password: <strong>123456</strong></span>
+      </div>
+
+      <form id="loginForm" class="login-form" novalidate>
+        <label>
+          Email
+          <input type="email" id="loginEmail" placeholder="user@gmail.com">
+          <small class="error-text" data-error-for="loginEmail"></small>
+        </label>
+        <label>
+          Password
+          <input type="password" id="loginPassword" placeholder="Enter password">
+          <small class="error-text" data-error-for="loginPassword"></small>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+        <p id="loginMessage" class="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
